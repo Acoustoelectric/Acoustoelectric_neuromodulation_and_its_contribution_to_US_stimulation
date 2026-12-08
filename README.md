@@ -1,5 +1,7 @@
 # Acoustoelectric neuromodulation and its contribution to US stimulation
 
+> **Correction (Nov 2026):** Fig 3c, 3d, 4b and 4c analysis scripts updated: fixed a coding error in the voltage-only/control groups, computed controls on the same EMG channel as the triplets, and in Figs 3c and 4b removed (rather than zeroed) the largest value in each group, with axes showing all points.
+
 ## Overview
 
 The code contained in this repository, works in conjunction with the datasets uploaded to figshare at: DOI: https://doi.org/10.6084/m9.figshare.c.7909283
